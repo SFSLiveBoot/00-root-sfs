@@ -20,6 +20,7 @@ usbmuxd atmel-firmware firmware-b43-installer pcmciautils hwdata dmidecode socat
 rfkill vbetool fbterm fbset gpm obexfs bluetooth kbd usb-modeswitch firmware-linux
 firmware-iwlwifi firmware-ath9k-htc firmware-brcm80211 tlp libu2f-udev firmware-linux firmware-realtek
 firmware-atheros firmware-sof-signed firmware-intel-graphics firmware-carl9170
+firmware-mediatek
 
 # networking
 ifenslave cifs-utils tcptraceroute freetds-bin hostapd wpasupplicant winbind tcpdump aria2 ftp atftp
@@ -110,11 +111,12 @@ dbus-user-session peek qdirstat dbus-x11 ibus-gtk4
 tigervnc-scraping-server tigervnc-standalone-server xvfb x11vnc xserver-xephyr
 tigervnc-viewer tigervnc-tools
 
-## x11 drivers
+## x11 & gfx drivers
 xserver-xorg-input-wacom xserver-xorg-input-joystick
 xserver-xorg-video-dummy xserver-xorg-video-qxl xserver-xorg-video-intel
 mesa-utils mesa-vulkan-drivers vulkan-tools glx-alternative-nvidia
 nvidia-installer-cleanup
+amd-smi
 
 # communication
 gnome-online-accounts
