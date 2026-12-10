@@ -116,7 +116,7 @@ xserver-xorg-input-wacom xserver-xorg-input-joystick
 xserver-xorg-video-dummy xserver-xorg-video-qxl xserver-xorg-video-intel
 mesa-utils mesa-vulkan-drivers vulkan-tools glx-alternative-nvidia
 nvidia-installer-cleanup
-amd-smi
+amd-smi rocminfo
 
 # communication
 gnome-online-accounts
