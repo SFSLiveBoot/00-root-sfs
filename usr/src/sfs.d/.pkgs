@@ -60,6 +60,7 @@ pwgen wamerican-small findutils xml-core runit ripgrep gnutls-bin htop login loc
 lksctp-tools libplist-utils libjpeg-turbo-progs less at bc cryptsetup dc expect info sqlite3 time ed vim jq yq
 uuid-runtime uuid tree zbar-tools sl xdelta sudo lm-sensors qpdf pv
 systemd-timesyncd xxd util-linux-extra gddrescue wtmpdb
+fd-find
 
 # security
 krb5-user krb5-pkinit kstart
